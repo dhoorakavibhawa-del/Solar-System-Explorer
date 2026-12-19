@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Solar System Explorer</title>
+
+  <!-- Connect CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Load Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+  <div class="app">
+
+    <header class="navbar">
+      <div class="logo">🌌 SOLAR EXPLORER</div>
+      <span class="nav-label">INTERACTIVE SPACE EXPERIENCE</span>
+    </header>
+
+    <section class="hero">
+      <p class="tag">WELCOME TO THE UNIVERSE</p>
+      <h1>Explore Our <span>Solar System</span></h1>
+      <p class="subtitle">
+        Discover planets, explore their orbits and travel through space.
+      </p>
+    </section>
+
+    <main>
+      <section class="space-card">
+        <div class="space-heading">
+          <h2>🌍 3D Solar System</h2>
+          <span class="live">● LIVE SIMULATION</span>
+        </div>
+
+        <div id="solar-system"></div>
+
+        <div class="controls">
+          <button id="playBtn">⏸ Pause</button>
+          <button id="resetBtn">↻ Reset</button>
+
+          <label>
+            Orbit speed
+            <input id="speed" type="range" min="0" max="5" value="1" step=".1">
+          </label>
+        </div>
+
+        <p class="hint">
+          Drag to rotate • Scroll to zoom • Select a planet below
+        </p>
+      </section>
+
+      <section class="planet-section">
+        <h2>Choose a Planet</h2>
+
+        <div class="planet-buttons" id="planetButtons"></div>
+
+        <div class="info-card">
+          <div>
+            <p class="tag">PLANET INFORMATION</p>
+            <h2 id="planetName">Earth</h2>
+            <p id="planetInfo">
+              Our home planet, the only known world with life.
+            </p>
+          </div>
+
+          <div class="planet-fact" id="planetFact">🌍</div>
+        </div>
+      </section>
+
+      <footer>
+        Made for curious explorers 🚀 | Solar System Explorer
+      </footer>
+    </main>
+
+  </div>
+
+  <!-- Connect JavaScript AFTER Three.js and HTML -->
+  <script src="script.js"></script>
+
+</body>
+</html>
